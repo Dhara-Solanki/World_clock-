@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>World Clock with Alarm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌍 World Clock with Alarm</h1>
+    
+    <div id="clocks">
+      <div class="clock" id="india">
+        <h2>India 🇮🇳</h2>
+        <div class="time" id="time-india">--:--:--</div>
+      </div>
+      <div class="clock" id="usa">
+        <h2>USA 🇺🇸</h2>
+        <div class="time" id="time-usa">--:--:--</div>
+      </div>
+      <div class="clock" id="uk">
+        <h2>UK 🇬🇧</h2>
+        <div class="time" id="time-uk">--:--:--</div>
+      </div>
+      <div class="clock" id="japan">
+        <h2>Japan 🇯🇵</h2>
+        <div class="time" id="time-japan">--:--:--</div>
+      </div>
+    </div>
+
+    <div class="alarm-section">
+      <h2>⏰ Set Alarm</h2>
+      <input type="time" id="alarm-time">
+      <button onclick="setAlarm()">Set Alarm</button>
+      <p id="alarm-status"></p>
+    </div>
+  </div>
+
+  <audio id="alarm-audio" src="https://www.soundjay.com/button/beep-07.wav" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
